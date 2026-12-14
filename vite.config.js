@@ -5,6 +5,6 @@ import tailwindcss from '@tailwindcss/vite'
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   // For GitHub Pages project repositories, change this to '/YOUR-REPO-NAME/'
-  // Example: base: '/nexora-business-website/',
+  // Example: base: '/Nexora-business-website/',
   base: '/',
 })
